@@ -21,7 +21,9 @@ No photo? Just type any dish name and search directly.
 
 ## Screenshots
 
-> _Upload a photo → AI identifies the dish → Browse recipes with nutrition_
+<img width="1511" height="898" alt="image" src="https://github.com/user-attachments/assets/f5da583a-5289-4142-a447-5d89c46eec7c" />
+<img width="1506" height="860" alt="image" src="https://github.com/user-attachments/assets/41d858b8-005b-4120-a7e6-0b659866c42b" />
+<img width="1512" height="857" alt="image" src="https://github.com/user-attachments/assets/fb333c26-9560-4459-8c33-72474ea81e84" />
 
 ---
 
