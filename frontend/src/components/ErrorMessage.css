@@ -1,0 +1,132 @@
+/* ── ErrorMessage.css ─────────────────────────────────────────────────── */
+
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 18px 20px;
+  margin: 20px 0;
+  border-radius: 14px;
+
+  background: #fff8f5;
+  border: 1.5px solid #f5cbb8;
+  box-shadow: 0 4px 20px rgba(220, 90, 40, 0.08);
+
+  /* enter animation */
+  opacity: 0;
+  transform: translateY(-6px) scale(0.99);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.error-banner--in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ── Icon ── */
+.error-banner__icon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.12));
+}
+
+/* ── Body ── */
+.error-banner__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.error-banner__title {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #b03a10;
+  letter-spacing: -0.01em;
+}
+
+.error-banner__message {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #6b3520;
+}
+
+/* technical details expander */
+.error-banner__details {
+  margin-top: 10px;
+}
+
+.error-banner__details summary {
+  font-size: 12px;
+  color: #a05030;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+}
+
+.error-banner__details summary::before {
+  content: "▸ ";
+}
+
+.error-banner__details[open] summary::before {
+  content: "▾ ";
+}
+
+.error-banner__details code {
+  display: block;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fde8dd;
+  font-size: 11.5px;
+  color: #8b2500;
+  word-break: break-all;
+  white-space: pre-wrap;
+  font-family: "SF Mono", "Fira Code", monospace;
+  border: 1px solid #f5c4af;
+}
+
+/* ── Actions ── */
+.error-banner__actions {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.error-banner__btn {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.error-banner__btn:active {
+  transform: scale(0.96);
+}
+
+.error-banner__btn--retry {
+  background: #e8500a;
+  color: #fff;
+}
+
+.error-banner__btn--retry:hover {
+  background: #c94108;
+}
+
+.error-banner__btn--dismiss {
+  background: #f5cbb8;
+  color: #7a3010;
+  padding: 6px 10px;
+}
+
+.error-banner__btn--dismiss:hover {
+  background: #f0b89e;
+}
